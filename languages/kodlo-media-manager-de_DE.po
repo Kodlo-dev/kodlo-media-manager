@@ -1,0 +1,362 @@
+# Copyright (C) 2026 Kodlo
+# This file is distributed under the same license as the Kodlo Media Manager plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodlo Media Manager 1.8.8\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-08 06:02+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-07-11 18:03+0300\n"
+"Last-Translator: Kodlo <hello@kodlo.dev>\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Kodlo internal translation tools\n"
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:148
+msgid "%s file size could not be verified. Upload blocked for security."
+msgstr "Die Dateigröße von %s konnte nicht überprüft werden. Upload aus Sicherheitsgründen blockiert."
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:244
+msgid "%s images are not allowed. It is recommended to use optimized images."
+msgstr "%s-Bilder sind nicht erlaubt. Es wird empfohlen, optimierte Bilder zu verwenden."
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:237
+msgid "%s images are not allowed. This image must be AVIF. Convert it to AVIF using a converter."
+msgstr "%s-Bilder sind nicht erlaubt. Dieses Bild muss AVIF sein. Konvertieren Sie es mit einem Konverter in AVIF."
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:221
+msgid "%s images are not allowed. This image must be WEBP or AVIF. Convert it to WEBP or AVIF using a converter."
+msgstr "%s-Bilder sind nicht erlaubt. Dieses Bild muss WEBP oder AVIF sein. Konvertieren Sie es mit einem Konverter in WEBP oder AVIF."
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:229
+msgid "%s images are not allowed. This image must be WEBP. Convert it to WEBP using a converter."
+msgstr "%s-Bilder sind nicht erlaubt. Dieses Bild muss WEBP sein. Konvertieren Sie es mit einem Konverter in WEBP."
+
+#: includes/class-kodlo-media-manager-assets.php:90
+#: includes/settings/class-kodlo-media-manager-settings-page.php:172
+#: includes/settings/class-kodlo-media-manager-settings-page.php:270
+msgid "Actions"
+msgstr "Aktionen"
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:289
+msgid "Add New Rule"
+msgstr "Neue Regel hinzufügen"
+
+#: includes/class-kodlo-media-manager-assets.php:92
+#: includes/settings/class-kodlo-media-manager-settings-page.php:225
+msgid "Allowed (Globally)"
+msgstr "Erlaubt (Global)"
+
+#: includes/class-kodlo-media-manager-assets.php:91
+#: includes/settings/class-kodlo-media-manager-settings-page.php:222
+msgid "Allowed (Media Library Only)"
+msgstr "Erlaubt (Nur Mediathek)"
+
+#: includes/class-kodlo-media-manager-assets.php:173
+msgid "Allowed Files"
+msgstr "Erlaubte Dateien"
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:334
+msgid "Apply plugin upload restrictions on the WordPress General Settings page (e.g., site icon uploads)."
+msgstr "Upload-Beschränkungen des Plugins auf der WordPress-Seite Allgemeine Einstellungen anwenden (z. B. Uploads des Website-Icons)."
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:116
+msgid "Auto-Sanitize Filenames"
+msgstr "Dateinamen automatisch bereinigen"
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:365
+msgid "Automatically adjust filenames to match the regular expression by removing disallowed characters and formatting."
+msgstr "Dateinamen automatisch anpassen, um dem regulären Ausdruck zu entsprechen, indem unzulässige Zeichen und Formatierungen entfernt werden."
+
+#: includes/class-kodlo-media-manager-assets.php:93
+#: includes/settings/class-kodlo-media-manager-settings-page.php:228
+msgid "Blocked (Globally)"
+msgstr "Blockiert (Global)"
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:130
+msgid "Configure the allowed formats, policies, and file size limits for WordPress uploads."
+msgstr "Konfigurieren Sie die erlaubten Formate, Richtlinien und Dateigrößenbeschränkungen für WordPress-Uploads."
+
+#: includes/class-kodlo-media-manager-assets.php:97
+#: includes/settings/class-kodlo-media-manager-settings-page.php:274
+#: includes/settings/class-kodlo-media-manager-settings-page.php:275
+msgid "Delete"
+msgstr "Löschen"
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:86
+msgid "Duplicate Filenames Check"
+msgstr "Dateiduplikat-Überprüfung"
+
+#: includes/class-kodlo-media-manager-assets.php:215
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-guard.php:312
+msgid "Duplicate filename detected: \"%s\" already exists in the Media Library. Please reuse the existing file or delete/rename it first."
+msgstr "Doppelter Dateiname erkannt: \"%s\" existiert bereits in der Mediathek. Bitte verwenden Sie die vorhandene Datei wieder oder löschen/benennen Sie sie zuerst um."
+
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-guard.php:109
+msgid "Duplicate filename validation could not verify the final upload name. Please try again."
+msgstr "Der endgültige Upload-Dateiname konnte nicht auf Duplikate geprüft werden. Bitte versuchen Sie es erneut."
+
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-guard.php:67
+msgid "Duplicate filename validation could not verify this upload. Please try again."
+msgstr "Dieser Upload konnte nicht auf doppelte Dateinamen geprüft werden. Bitte versuchen Sie es erneut."
+
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-ajax-controller.php:75
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-guard.php:132
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-guard.php:144
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-guard.php:152
+msgid "Duplicate filename validation is temporarily unavailable. Please try again."
+msgstr "Die Prüfung auf doppelte Dateinamen ist vorübergehend nicht verfügbar. Bitte versuchen Sie es erneut."
+
+#: includes/class-kodlo-media-manager-assets.php:176
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-guard.php:75
+msgid "Duplicate filename validation is temporarily unavailable. Please try the upload again."
+msgstr "Die Prüfung auf doppelte Dateinamen ist vorübergehend nicht verfügbar. Bitte versuchen Sie den Upload erneut."
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:312
+msgid "Enable duplicate filename checking during uploads."
+msgstr "Dateiduplikat-Überprüfung bei Uploads aktivieren."
+
+#: includes/class-kodlo-media-manager-assets.php:85
+#: includes/settings/class-kodlo-media-manager-settings-page.php:167
+#: includes/settings/class-kodlo-media-manager-settings-page.php:197
+#: includes/settings/class-kodlo-media-manager-settings-page.php:202
+msgid "Extension"
+msgstr "Erweiterung"
+
+#: includes/class-kodlo-media-manager-assets.php:211
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:157
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:266
+msgid "File \"%1$s\" exceeds the %2$d KB limit."
+msgstr "Datei \"%1$s\" überschreitet das Limit von %2$d KB."
+
+#: includes/class-kodlo-media-manager-assets.php:174
+msgid "File Format Blocked"
+msgstr "Dateiformat blockiert"
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:102
+msgid "Filename Regex Pattern"
+msgstr "Dateiname Regex-Muster"
+
+#: includes/class-kodlo-media-manager-assets.php:209
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-guard.php:118
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:134
+msgid "Filename is invalid or does not match the required validation pattern."
+msgstr "Der Dateiname ist ungültig oder entspricht nicht dem Validierungsmuster."
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:94
+msgid "General Settings Page Uploads"
+msgstr "Uploads auf der Seite Allgemeine Einstellungen"
+
+#: includes/class-kodlo-media-manager-assets.php:96
+#: includes/settings/class-kodlo-media-manager-settings-page.php:194
+#: includes/settings/class-kodlo-media-manager-settings-page.php:262
+msgid "H"
+msgstr "H"
+
+#: includes/class-kodlo-media-manager-assets.php:213
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:188
+msgid "Image \"%1$s\" exceeds the allowed dimensions: %2$d × %3$d px (Width × Height)."
+msgstr "Das Bild \"%1$s\" überschreitet die zulässigen Abmessungen: %2$d × %3$d px (Breite × Höhe)."
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:173
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:179
+msgid "Image dimensions could not be verified. Upload blocked for security."
+msgstr "Die Bildabmessungen konnten nicht überprüft werden. Der Upload wurde aus Sicherheitsgründen blockiert."
+
+#: includes/admin/class-kodlo-media-manager-install-notice.php:54
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-ajax-controller.php:29
+msgid "Invalid nonce."
+msgstr "Ungültiger Nonce."
+
+#: includes/class-kodlo-media-manager-assets.php:205
+msgid "JPG/JPEG images are not allowed. It is recommended to use optimized images."
+msgstr "JPG/JPEG-Bilder sind nicht erlaubt. Es wird empfohlen, optimierte Bilder zu verwenden."
+
+#: includes/class-kodlo-media-manager-assets.php:201
+msgid "JPG/JPEG images are not allowed. This image must be AVIF. Convert it to AVIF using a converter."
+msgstr "JPG/JPEG-Bilder sind nicht erlaubt. Dieses Bild muss im Format AVIF vorliegen. Konvertieren Sie es mit einem Konverter in AVIF."
+
+#: includes/class-kodlo-media-manager-assets.php:193
+msgid "JPG/JPEG images are not allowed. This image must be WEBP or AVIF. Convert it to WEBP or AVIF using a converter."
+msgstr "JPG/JPEG-Bilder sind nicht erlaubt. Dieses Bild muss im Format WEBP oder AVIF vorliegen. Konvertieren Sie es mit einem Konverter in WEBP oder AVIF."
+
+#: includes/class-kodlo-media-manager-assets.php:197
+msgid "JPG/JPEG images are not allowed. This image must be WEBP. Convert it to WEBP using a converter."
+msgstr "JPG/JPEG-Bilder sind nicht erlaubt. Dieses Bild muss im Format WEBP vorliegen. Konvertieren Sie es mit einem Konverter in WEBP."
+
+#: kodlo-media-manager.php:92
+msgid "Kodlo Media Manager requires PHP %1$s or newer. Detected version: %2$s."
+msgstr "Kodlo Media Manager erfordert PHP %1$s oder neuer. Erkannte Version: %2$s."
+
+#: kodlo-media-manager.php:101
+msgid "Kodlo Media Manager requires WordPress %1$s or newer. Detected version: %2$s."
+msgstr "Kodlo Media Manager erfordert WordPress %1$s oder neuer. Erkannte Version: %2$s."
+
+#: includes/class-kodlo-media-manager-assets.php:86
+#: includes/settings/class-kodlo-media-manager-settings-page.php:168
+#: includes/settings/class-kodlo-media-manager-settings-page.php:207
+#: includes/settings/class-kodlo-media-manager-settings-page.php:212
+msgid "MIME Type"
+msgstr "MIME-Typ"
+
+#: includes/class-kodlo-media-manager-assets.php:89
+#: includes/settings/class-kodlo-media-manager-settings-page.php:171
+#: includes/settings/class-kodlo-media-manager-settings-page.php:193
+#: includes/settings/class-kodlo-media-manager-settings-page.php:194
+#: includes/settings/class-kodlo-media-manager-settings-page.php:244
+msgid "Max Dim (px)"
+msgstr "Max. Dimension (px)"
+
+#: includes/class-kodlo-media-manager-assets.php:88
+#: includes/settings/class-kodlo-media-manager-settings-page.php:170
+#: includes/settings/class-kodlo-media-manager-settings-page.php:232
+#: includes/settings/class-kodlo-media-manager-settings-page.php:239
+msgid "Max Size (kb)"
+msgstr "Max. Größe (kb)"
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:74
+msgid "Media Manager Settings"
+msgstr "Media Manager Einstellungen"
+
+#: kodlo-media-manager.php:71
+msgid "More information about Kodlo Media Manager"
+msgstr "Weitere Informationen zu Kodlo Media Manager"
+
+#: includes/class-kodlo-media-manager-assets.php:94
+#: includes/settings/class-kodlo-media-manager-settings-page.php:238
+msgid "No limit"
+msgstr "Kein Limit"
+
+#: includes/admin/class-kodlo-media-manager-install-notice.php:58
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-ajax-controller.php:33
+msgid "No permission."
+msgstr "Keine Berechtigung."
+
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-ajax-controller.php:37
+#: includes/duplicate-guard/class-kodlo-media-manager-duplicate-ajax-controller.php:59
+msgid "No valid filenames provided."
+msgstr "Es wurden keine gültigen Dateinamen angegeben."
+
+#: includes/class-kodlo-media-manager-assets.php:100
+#: includes/settings/class-kodlo-media-manager-settings-page.php:268
+msgid "Not an image"
+msgstr "Kein Bild"
+
+#: includes/class-kodlo-media-manager-assets.php:172
+msgid "OK"
+msgstr "OK"
+
+#: includes/class-kodlo-media-manager-assets.php:208
+msgid "Only the configured formats are allowed."
+msgstr "Nur die konfigurierten Formate sind erlaubt."
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:125
+msgid "Only the following formats are allowed for Media Library: %s"
+msgstr "Für die Mediathek sind nur folgende Formate erlaubt: %s"
+
+#: includes/class-kodlo-media-manager-assets.php:192
+msgid "PNG images are not allowed. It is recommended to use optimized images."
+msgstr "PNG-Bilder sind nicht erlaubt. Es wird empfohlen, optimierte Bilder zu verwenden."
+
+#: includes/class-kodlo-media-manager-assets.php:188
+msgid "PNG images are not allowed. This image must be AVIF. Convert it to AVIF using a converter."
+msgstr "PNG-Bilder sind nicht erlaubt. Dieses Bild muss im Format AVIF vorliegen. Konvertieren Sie es mit einem Konverter in AVIF."
+
+#: includes/class-kodlo-media-manager-assets.php:180
+msgid "PNG images are not allowed. This image must be WEBP or AVIF. Convert it to WEBP or AVIF using a converter."
+msgstr "PNG-Bilder sind nicht erlaubt. Dieses Bild muss im Format WEBP oder AVIF vorliegen. Konvertieren Sie es mit einem Konverter in WEBP oder AVIF."
+
+#: includes/class-kodlo-media-manager-assets.php:184
+msgid "PNG images are not allowed. This image must be WEBP. Convert it to WEBP using a converter."
+msgstr "PNG-Bilder sind nicht erlaubt. Dieses Bild muss im Format WEBP vorliegen. Konvertieren Sie es mit einem Konverter in WEBP."
+
+#: includes/settings/class-kodlo-media-manager-settings-page.php:391
+msgid "Regular expression (without delimiters) to validate uploaded filenames."
+msgstr "Regulärer Ausdruck (ohne Trennzeichen) zur Überprüfung hochgeladener Dateinamen."
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:58
+msgid "SVG content must use the canonical .svg file extension."
+msgstr "SVG-Inhalte müssen die kanonische Dateierweiterung .svg verwenden."
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:253
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:281
+msgid "SVG sanitization failed. The file contains invalid XML or potential security threats."
+msgstr "SVG-Bereinigung fehlschlagen. Die Datei enthält ungültiges XML oder potenzielle Sicherheitsbedrohungen."
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:274
+msgid "SVG uploads require the PHP DOM/XML extension. Ask the site administrator or hosting provider to enable it."
+msgstr "Für SVG-Uploads ist die PHP-Erweiterung DOM/XML erforderlich. Bitten Sie die Website-Administration oder Ihren Hosting-Anbieter, sie zu aktivieren."
+
+#: kodlo-media-manager.php:44
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/admin/class-kodlo-media-manager-install-notice.php:37
+msgid "Starter upload rules are active. Please <a href=\"%s\">review the settings page</a> and adjust the formats, limits, and filename policy for this site."
+msgstr "Die ersten Upload-Regeln sind aktiv. Bitte <a href=\"%s\">prüfen Sie die Einstellungsseite</a> und passen Sie Formate, Grenzwerte und die Dateinamenrichtlinie für diese Website an."
+
+#: includes/admin/class-kodlo-media-manager-install-notice.php:32
+msgid "Thank you for installing Kodlo Media Manager!"
+msgstr "Vielen Dank für die Installation von Kodlo Media Manager!"
+
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:90
+msgid "The %s format is allowed only in the WordPress Media Library."
+msgstr "Das Format %s ist nur in der WordPress-Mediathek erlaubt."
+
+#: includes/class-kodlo-media-manager-assets.php:207
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:51
+#: includes/upload/class-kodlo-media-manager-upload-validator.php:67
+msgid "The %s format is blocked globally on this site."
+msgstr "Das Format %s ist auf dieser Website global blockiert."
+
+#: includes/settings/class-kodlo-media-manager-rule-schema.php:500
+msgid "The filename pattern uses unsupported or unsafe regular-expression syntax. The default pattern was restored."
+msgstr "Das Dateinamensmuster verwendet eine nicht unterstützte oder unsichere Syntax für reguläre Ausdrücke. Das Standardmuster wurde wiederhergestellt."
+
+#: includes/settings/class-kodlo-media-manager-rule-schema.php:512
+msgid "The filename pattern was saved, but automatic filename adjustment was disabled because this pattern cannot be generated deterministically."
+msgstr "Das Dateinamenmuster wurde gespeichert, die automatische Anpassung von Dateinamen jedoch deaktiviert, da dieses Muster nicht eindeutig erzeugt werden kann."
+
+#: includes/class-kodlo-media-manager-assets.php:101
+msgid "This extension is already defined in another rule."
+msgstr "Diese Erweiterung ist bereits in einer anderen Regel definiert."
+
+#: includes/class-kodlo-media-manager-assets.php:102
+msgid "This file format is insecure and cannot be allowed for uploads."
+msgstr "Dieses Dateiformat ist unsicher und kann nicht für Uploads zugelassen werden."
+
+#: includes/class-kodlo-media-manager-assets.php:87
+#: includes/settings/class-kodlo-media-manager-settings-page.php:169
+#: includes/settings/class-kodlo-media-manager-settings-page.php:216
+#: includes/settings/class-kodlo-media-manager-settings-page.php:219
+msgid "Upload Policy"
+msgstr "Upload-Richtlinie"
+
+#: includes/class-kodlo-media-manager-assets.php:175
+msgid "Upload Validation Unavailable"
+msgstr "Upload-Prüfung nicht verfügbar"
+
+#: kodlo-media-manager.php:72
+msgid "View details"
+msgstr "Details anzeigen"
+
+#: includes/class-kodlo-media-manager-assets.php:95
+#: includes/settings/class-kodlo-media-manager-settings-page.php:193
+#: includes/settings/class-kodlo-media-manager-settings-page.php:251
+msgid "W"
+msgstr "B"
+
+#: includes/class-kodlo-media-manager-assets.php:99
+msgid "e.g. image/svg+xml"
+msgstr "z. B. image/svg+xml"
+
+#: includes/class-kodlo-media-manager-assets.php:98
+msgid "e.g. svg"
+msgstr "z. B. svg"
+
+#: kodlo-media-manager.php:103
+msgid "unknown"
+msgstr "unbekannt"

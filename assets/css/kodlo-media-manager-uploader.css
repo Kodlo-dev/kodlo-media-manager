@@ -1,0 +1,53 @@
+/**
+ * Upload guard dialog styles for Kodlo Media Manager.
+ */
+
+.kodlo-media-manager-upload-dialog-overlay {
+	position: fixed;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	background: rgba(0, 0, 0, 0.6);
+	z-index: 160100;
+}
+
+.kodlo-media-manager-upload-dialog {
+	box-sizing: border-box;
+	width: min(500px, 100%);
+	padding: 24px;
+	border-radius: 4px;
+	background: #fff;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+	color: #1d2327;
+}
+
+.kodlo-media-manager-upload-dialog__title {
+	margin: 0 0 12px;
+	color: #b32d2e;
+	font-size: 18px;
+	line-height: 1.4;
+}
+
+.kodlo-media-manager-upload-dialog__description {
+	margin: 0 0 20px;
+	color: #50575e;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.kodlo-media-manager-upload-dialog__actions {
+	display: flex;
+	justify-content: flex-end;
+}
+
+@media (max-width: 782px) {
+	.kodlo-media-manager-upload-dialog-overlay {
+		padding: 12px;
+	}
+
+	.kodlo-media-manager-upload-dialog {
+		padding: 20px;
+	}
+}

@@ -1,0 +1,238 @@
+/**
+ * Admin CSS for Kodlo Media Manager
+ * This stylesheet styles the rules configuration table inside the standard
+ * WordPress Settings -> Media admin page, ensuring it matches WordPress's native admin aesthetics.
+ */
+
+/* Main Rules Table Styling */
+.kodlo-media-manager-rules-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 10px;
+	margin-bottom: 15px;
+	max-width: 1100px;
+}
+
+.kodlo-media-manager-rules-table th {
+	text-align: left;
+	font-weight: 600;
+	padding: 10px;
+	border-bottom: 2px solid #ccd0d4;
+	background: #f8f9fa;
+}
+
+.kodlo-media-manager-rules-table td {
+	padding: 8px 10px;
+	border-bottom: 1px solid #e2e4e7;
+	vertical-align: middle;
+}
+
+.kodlo-media-manager-rules-table tbody tr:hover {
+	background: #f6f7f7;
+}
+
+.kodlo-media-manager-rules-table input[type="text"],
+.kodlo-media-manager-rules-table input[type="number"],
+.kodlo-media-manager-rules-table select {
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box;
+	margin: 0;
+}
+
+.kodlo-media-manager-extension-input {
+	text-transform: lowercase;
+}
+
+.kodlo-media-manager-rules-table .kodlo-media-manager-col-extension {
+	width: 15%;
+}
+
+.kodlo-media-manager-rules-table .kodlo-media-manager-col-mime {
+	width: 23%;
+}
+
+.kodlo-media-manager-rules-table .kodlo-media-manager-col-policy {
+	width: 24%;
+}
+
+.kodlo-media-manager-rules-table .kodlo-media-manager-col-size {
+	width: 12%;
+}
+
+.kodlo-media-manager-rules-table .kodlo-media-manager-col-dimensions {
+	width: 20%;
+}
+
+.kodlo-media-manager-rules-table .kodlo-media-manager-col-actions {
+	width: 6%;
+	text-align: center;
+}
+
+.kodlo-media-manager-dimension-fields {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.kodlo-media-manager-rules-table .kodlo-media-manager-dimension-input {
+	width: 45%;
+	text-align: center;
+}
+
+.kodlo-media-manager-dimension-separator {
+	color: #72777c;
+	font-weight: bold;
+}
+
+/* Actions & Buttons */
+.kodlo-media-manager-delete-rule {
+	color: #b32d2e;
+	cursor: pointer;
+	text-decoration: none;
+	background: transparent;
+	border: none;
+	padding: 4px;
+	margin: 0;
+	box-shadow: none;
+	display: inline-block;
+	transition: color 0.1s ease-in-out;
+}
+
+.kodlo-media-manager-delete-rule .dashicons-no {
+	text-decoration: none;
+}
+
+.kodlo-media-manager-delete-rule:hover,
+.kodlo-media-manager-delete-rule:focus {
+	color: #e63b3d;
+	background: transparent;
+	text-decoration: none;
+	box-shadow: none;
+}
+
+.kodlo-media-manager-delete-rule:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.kodlo-media-manager-rules-actions {
+	margin-top: 10px;
+	max-width: 1100px;
+}
+
+.kodlo-media-manager-rules-table.kodlo-media-manager-hide-dimensions .kodlo-media-manager-col-dimensions {
+	display: none;
+}
+
+.kodlo-media-manager-not-image-label {
+	color: #8c8f94;
+	font-style: italic;
+	font-size: 13px;
+	display: inline-block;
+}
+
+.kodlo-media-manager-rules-table input[type="number"].kodlo-media-manager-input-disabled {
+	background-color: #f0f0f1;
+	color: #a7aaad;
+	cursor: not-allowed;
+	border-color: #dcdcde;
+	box-shadow: none;
+}
+
+.kodlo-media-manager-hidden {
+	display: none;
+}
+
+.kodlo-media-manager-rules-table input[list]::-webkit-calendar-picker-indicator {
+	display: none;
+}
+
+/* Mobile & Responsive Layout */
+@media (max-width: 782px) {
+	.kodlo-media-manager-rules-table,
+	.kodlo-media-manager-rules-table thead,
+	.kodlo-media-manager-rules-table tbody,
+	.kodlo-media-manager-rules-table tr,
+	.kodlo-media-manager-rules-table td {
+		display: block;
+	}
+
+	.kodlo-media-manager-rules-table thead {
+		display: none;
+	}
+
+	.kodlo-media-manager-rules-table tbody tr {
+		border: 1px solid #ccd0d4;
+		background: #fff;
+		border-radius: 6px;
+		padding: 12px 16px;
+		margin-bottom: 16px;
+		box-shadow: 0 1px 3px rgba( 0, 0, 0, 0.05 );
+		position: relative;
+		padding-top: 20px;
+	}
+
+	.kodlo-media-manager-rules-table td {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		border: none;
+		padding: 6px 0;
+		width: 100%;
+		box-sizing: border-box;
+	}
+
+	.kodlo-media-manager-rules-table td::before {
+		content: attr(data-col-name);
+		font-weight: 600;
+		color: #1d2327;
+		font-size: 13px;
+		margin-bottom: 4px;
+		margin-right: 0;
+		display: block;
+	}
+
+	.kodlo-media-manager-rules-table td input[type="text"],
+	.kodlo-media-manager-rules-table td input[type="number"],
+	.kodlo-media-manager-rules-table td select,
+	.kodlo-media-manager-rules-table td .kodlo-media-manager-dimension-fields,
+	.kodlo-media-manager-rules-table td .kodlo-media-manager-not-image-label {
+		width: 100%;
+		max-width: 100%;
+	}
+
+	.kodlo-media-manager-rules-table td .kodlo-media-manager-not-image-label {
+		text-align: left;
+	}
+
+	.kodlo-media-manager-rules-table td input[type="number"].kodlo-media-manager-dimension-input {
+		width: 45%;
+	}
+
+	.kodlo-media-manager-rules-table td.kodlo-media-manager-col-actions {
+		position: absolute;
+		top: 12px;
+		right: 12px;
+		z-index: 10;
+		width: auto;
+		border: none;
+		padding: 0;
+		margin: 0;
+	}
+
+	.kodlo-media-manager-rules-table td.kodlo-media-manager-col-actions .kodlo-media-manager-delete-rule span {
+		font-size: 24px;
+		width: 24px;
+		height: 24px;
+		line-height: 24px;
+	}
+
+	.kodlo-media-manager-rules-table td.kodlo-media-manager-col-actions::before {
+		display: none;
+	}
+
+	.kodlo-media-manager-rules-table tr.kodlo-media-manager-hide-row-dimensions td.kodlo-media-manager-col-dimensions {
+		display: none;
+	}
+}
