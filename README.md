@@ -18,9 +18,12 @@ WordPress 6.6 or later and PHP 7.4 or later. SVG handling requires PHP DOM suppo
 
 ## Installation
 
-1. Install Kodlo Media Manager from the WordPress plugin directory, or place the plugin directory in `wp-content/plugins/` and activate it.
-2. Open **Settings → Media** and review the initial format rules. Check that the defaults suit your site before editors start uploading.
-3. Set the desired policy and limits for each format. Test with a permitted file and a deliberately out-of-policy file in the standard Media Library.
+1. In WordPress, go to **Plugins → Add New Plugin** and search for **Kodlo Media Manager**.
+2. Select **Install Now**, then **Activate**.
+3. Open **Settings → Media** and review the initial format rules. Check that the defaults suit your site before editors start uploading.
+4. Set the desired policy and limits for each format. Test with a permitted file and a deliberately out-of-policy file in the standard Media Library.
+
+For a file-transfer installation, place the `kodlo-media-manager` directory in `wp-content/plugins/`, then activate the plugin.
 
 ## Frequently asked questions
 
