@@ -1,6 +1,6 @@
 === Kodlo Media Manager ===
 Contributors: kodlo, imaginary222
-Donate link: https://kodlo.dev/
+Donate link: https://github.com/Kodlo-dev/kodlo-media-manager#donations
 Tags: media library, file upload, svg, filename, image sizes
 Requires at least: 6.6
 Tested up to: 7.1
@@ -89,6 +89,16 @@ Deleting the plugin through the WordPress Plugins screen runs its uninstall clea
 ### Try It Before Installing
 
 Use **Live Preview** on WordPress.org to explore the upload rules directly in **Settings -> Media** before installing the plugin.
+
+= Donations =
+
+Use the address for the asset and network listed below.
+
+* **USDT (TRC20)** `TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H`
+* **USDC (Solana)** `H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV`
+* **BTC (Bitcoin)** `14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm`
+* **ZEC (Zcash)** `t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L`
+* **ETH (Ethereum)** `0xaa7d6941200262354ea3eb286f8252f646f8e3af`
 
 == Installation ==
 
